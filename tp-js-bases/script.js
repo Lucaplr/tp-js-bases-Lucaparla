@@ -22,7 +22,7 @@ for (let i = 1; i <= 10; i++) {
 
 
 const saluer = (prenom) => {
-	return `Bonjour, ${prenom} ! Comment vas-tu ?`;
+	return "Bonjour, "+ prenom + " ! Comment vas-tu ?";
 };
 
 console.log(saluer("Luca"));
